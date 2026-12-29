@@ -1,45 +1,33 @@
 <div align="center">
 
-# Hi, I'm Finn (capbeard)
+# Finn · capbeard
 
-**Maker of [Polaris](https://github.com/capbeard/polaris) · Open-source iOS sideloading & self-hosting**
+**Polaris 作者 · 独立开发者 | Maker of Polaris**
 
-[English](#english) · [中文](#中文)
+[中文](#中文) · [English](#english)
 
 </div>
 
-<a id="english"></a>
-
-## English
-
-Independent developer focused on clean, local-first open-source utilities for iOS sideloading and self-hosting.
-
-### Featured Projects
-
-- **[Polaris](https://github.com/capbeard/polaris)** (`AGPL-3.0`) — Open-source app & sideload radar (PWA + iOS unsigned IPA). Cross-source search, update tracking, and one-tap handoff to LCSign, Feather, SideStore, AltStore, and TrollStore. Zero backend, no tracking, local-only data.
-  - [Live PWA](https://polaris.finn199502.workers.dev/) · [Latest iOS IPA](https://github.com/capbeard/polaris/releases/latest) · [AltStore Source](https://raw.githubusercontent.com/capbeard/polaris/main/altstore-source.json)
-- **[ipa-source](https://github.com/capbeard/ipa-source)** (`MIT`) — Automated AltSource & LCSign repository indexing official open-source GitHub Release unsigned IPAs only. No hosted binaries.
-
-### Community & Feedback
-
-- Telegram Channel (Releases): [t.me/polaris_ipa](https://t.me/polaris_ipa)
-- Telegram Group (Discussion): [t.me/polaris_ipa_chat](https://t.me/polaris_ipa_chat)
-- Bug Reports & Suggestions: [GitHub Issues](https://github.com/capbeard/polaris/issues)
-
 <a id="中文"></a>
-
 ## 中文
 
 独立开发者，专注构建纯净、本地优先的 iOS 侧载与开源效率工具。
 
-### 主力开源项目
+| 项目 | 说明 | 快捷入口 |
+| :--- | :--- | :--- |
+| **[Polaris](https://github.com/capbeard/polaris)** | 开源应用与侧载雷达（PWA + iOS IPA），零后端、无追踪、五大签名器一键转签 | [在线 PWA](https://polaris.finn199502.workers.dev/) · [下载 IPA](https://github.com/capbeard/polaris/releases/latest) · [AltStore 源](https://raw.githubusercontent.com/capbeard/polaris/main/altstore-source.json) |
+| **[ipa-source](https://github.com/capbeard/ipa-source)** | 自维护开源 IPA 软件源（AltSource / LCSign 双格式），仅索引官方 Release | [查看订阅地址](https://github.com/capbeard/ipa-source#中文) |
 
-- **[Polaris（北极星）](https://github.com/capbeard/polaris)**（`AGPL-3.0`）— 开源应用与侧载雷达（在线 PWA + iOS 未签名 IPA）。支持跨源搜索、收藏追更与五大签名工具（LCSign / Feather / SideStore / AltStore / TrollStore）一键转签；零后端、无广告追踪、数据仅存本地。
-  - [在线 PWA](https://polaris.finn199502.workers.dev/) · [下载最新 iOS IPA](https://github.com/capbeard/polaris/releases/latest) · [AltStore 独立源](https://raw.githubusercontent.com/capbeard/polaris/main/altstore-source.json)
-- **[ipa-source](https://github.com/capbeard/ipa-source)**（`MIT`）— 自动化 IPA 软件源（AltSource / LCSign 双格式），仅索引公开开源项目官方 Release 未签名包，不托管安装包本体。
+**交流与反馈**：[Telegram 发布频道](https://t.me/polaris_ipa) · [Telegram 交流群](https://t.me/polaris_ipa_chat) · [GitHub Issues](https://github.com/capbeard/polaris/issues)
 
-### 交流与反馈
+<a id="english"></a>
+## English
 
-- Telegram 官方发布频道：[t.me/polaris_ipa](https://t.me/polaris_ipa)
-- Telegram 交流反馈群：[t.me/polaris_ipa_chat](https://t.me/polaris_ipa_chat)
-- 问题反馈与收录建议：[GitHub Issues](https://github.com/capbeard/polaris/issues)
+Independent developer building clean, local-first open-source utilities for iOS sideloading and self-hosting.
+
+| Project | Overview | Links |
+| :--- | :--- | :--- |
+| **[Polaris](https://github.com/capbeard/polaris)** | Open-source app & sideload radar (PWA + iOS IPA). Zero backend, no tracking, one-tap handoff to 5 signers. | [Live PWA](https://polaris.finn199502.workers.dev/) · [Latest IPA](https://github.com/capbeard/polaris/releases/latest) · [AltStore Source](https://raw.githubusercontent.com/capbeard/polaris/main/altstore-source.json) |
+| **[ipa-source](https://github.com/capbeard/ipa-source)** | Automated AltSource & LCSign repository indexing official open-source GitHub Release IPAs only. | [Source URLs](https://github.com/capbeard/ipa-source#english) |
+
+**Community**: [Telegram Channel](https://t.me/polaris_ipa) · [Telegram Group](https://t.me/polaris_ipa_chat) · [GitHub Issues](https://github.com/capbeard/polaris/issues)
