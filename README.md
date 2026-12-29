@@ -1,23 +1,45 @@
-# Finn (capbeard)
+<div align="center">
 
-中国人在越南，折腾 iOS 侧载、Surge 与服务器。对科技产物要求克制、纯净、简约、美观。
+# Hi, I'm Finn (capbeard)
 
-A Chinese maker in Vietnam, tinkering with iOS sideloading, Surge, and home servers. I like tech that's restrained, clean, minimal, and beautiful.
+**Maker of [Polaris](https://github.com/capbeard/polaris) · Open-source iOS sideloading & self-hosting**
 
-## 项目 / Projects
+[English](#english) · [中文](#中文)
 
-- **[Polaris](https://github.com/capbeard/polaris)** — 开源应用与侧载雷达：发现、收藏、追更、下载，PWA + iOS IPA。在线体验：https://polaris.finn199502.workers.dev/
-  Open-source app & sideload radar: discover, favorite, track updates, download. PWA + iOS IPA.
-- **[ipa-source](https://github.com/capbeard/ipa-source)** — 自维护 IPA 软件源，AltSource / LCSign 双格式自动刷新，另有 GitHub 100 源。
-  Self-maintained IPA source in AltSource & LCSign formats, auto-refreshed, plus a GitHub 100 source.
-- **[surge-scripts](https://github.com/capbeard/surge-scripts)** — Surge 模块合集：哔哩哔哩每日任务（国际版）、声荐小助手、Apple Intelligence 分流等。
-  Surge modules: Bilibili daily tasks (international), Shengjian helper, Apple Intelligence routing, and more.
-- **[scripting-scripts](https://github.com/capbeard/scripting-scripts)** — Scripting App 小组件：Surge 雷达/面板、汇率、机场用量等，一键导入。
-  Scripting app widgets: Surge radar/panel, exchange rates, airport usage — one-tap import.
-- **[itvplus](https://github.com/capbeard/itvplus)** — i短剧插件维护仓库。
-  iDuanJu plugin packages.
+</div>
 
-## 联系 / Contact
+<a id="english"></a>
 
-- Telegram 频道 / Channel：https://t.me/polaris_ipa
-- 交流群 / Group：https://t.me/polaris_ipa_chat
+## English
+
+Independent developer focused on clean, local-first open-source utilities for iOS sideloading and self-hosting.
+
+### Featured Projects
+
+- **[Polaris](https://github.com/capbeard/polaris)** (`AGPL-3.0`) — Open-source app & sideload radar (PWA + iOS unsigned IPA). Cross-source search, update tracking, and one-tap handoff to LCSign, Feather, SideStore, AltStore, and TrollStore. Zero backend, no tracking, local-only data.
+  - [Live PWA](https://polaris.finn199502.workers.dev/) · [Latest iOS IPA](https://github.com/capbeard/polaris/releases/latest) · [AltStore Source](https://raw.githubusercontent.com/capbeard/polaris/main/altstore-source.json)
+- **[ipa-source](https://github.com/capbeard/ipa-source)** (`MIT`) — Automated AltSource & LCSign repository indexing official open-source GitHub Release unsigned IPAs only. No hosted binaries.
+
+### Community & Feedback
+
+- Telegram Channel (Releases): [t.me/polaris_ipa](https://t.me/polaris_ipa)
+- Telegram Group (Discussion): [t.me/polaris_ipa_chat](https://t.me/polaris_ipa_chat)
+- Bug Reports & Suggestions: [GitHub Issues](https://github.com/capbeard/polaris/issues)
+
+<a id="中文"></a>
+
+## 中文
+
+独立开发者，专注构建纯净、本地优先的 iOS 侧载与开源效率工具。
+
+### 主力开源项目
+
+- **[Polaris（北极星）](https://github.com/capbeard/polaris)**（`AGPL-3.0`）— 开源应用与侧载雷达（在线 PWA + iOS 未签名 IPA）。支持跨源搜索、收藏追更与五大签名工具（LCSign / Feather / SideStore / AltStore / TrollStore）一键转签；零后端、无广告追踪、数据仅存本地。
+  - [在线 PWA](https://polaris.finn199502.workers.dev/) · [下载最新 iOS IPA](https://github.com/capbeard/polaris/releases/latest) · [AltStore 独立源](https://raw.githubusercontent.com/capbeard/polaris/main/altstore-source.json)
+- **[ipa-source](https://github.com/capbeard/ipa-source)**（`MIT`）— 自动化 IPA 软件源（AltSource / LCSign 双格式），仅索引公开开源项目官方 Release 未签名包，不托管安装包本体。
+
+### 交流与反馈
+
+- Telegram 官方发布频道：[t.me/polaris_ipa](https://t.me/polaris_ipa)
+- Telegram 交流反馈群：[t.me/polaris_ipa_chat](https://t.me/polaris_ipa_chat)
+- 问题反馈与收录建议：[GitHub Issues](https://github.com/capbeard/polaris/issues)
