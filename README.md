@@ -11,7 +11,7 @@
 <a id="中文"></a>
 ## 中文
 
-中国人在越南，折腾 iOS 侧载、Surge 和服务器。对科技产物要求克制、纯净、简约、美观。
+独立开发者，专注构建纯净、本地优先的 iOS 侧载与开源效率工具。
 
 **[Polaris](https://github.com/capbeard/polaris)** — 开源应用与侧载雷达（PWA + iOS IPA），零后端无追踪，六大签名器一键转签。
 [在线体验](https://polarishub.app/) · [下载 IPA](https://github.com/capbeard/polaris/releases/latest) · [官方源](https://raw.githubusercontent.com/capbeard/polaris/main/altstore-source.json)
@@ -24,7 +24,7 @@
 <a id="english"></a>
 ## English
 
-Indie developer based in Vietnam, into iOS sideloading, Surge and home servers. I like my tech restrained, clean, simple and beautiful.
+Independent developer building clean, local-first open-source utilities for iOS sideloading and self-hosting.
 
 **[Polaris](https://github.com/capbeard/polaris)** — Open-source app & sideload radar (PWA + iOS IPA). Zero backend, no tracking, one-tap handoff to 6 signers.
 [Live PWA](https://polarishub.app/) · [Download IPA](https://github.com/capbeard/polaris/releases/latest) · [AltStore source](https://raw.githubusercontent.com/capbeard/polaris/main/altstore-source.json)
